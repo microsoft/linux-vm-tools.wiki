@@ -6,9 +6,13 @@ From a clean install of an Ubuntu 18.04 image, issue the following commands in a
 
 `
 sudo apt-get install curl
+
 sudo curl -O https://raw.githubusercontent.com/Microsoft/linux-vm-tools/master/ubuntu/18.04/install.sh
+
 sudo chmod +x install.sh
+
 sudo ./install.sh
+
 `
 
 After you’ve run your scripts, shut down your VM. On your host machine in a powershell prompt, execute this command:
