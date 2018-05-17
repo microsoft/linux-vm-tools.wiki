@@ -1,1 +1,3 @@
-This is where we explain how to onboard.
+We will soon support enhanced Ubuntu VMs for Hyper-V through our [VM gallery](https://docs.microsoft.com/en-us/virtualization/hyper-v-on-windows/quick-start/quick-create-virtual-machine). Alternatively, you can achieve a similar experience to what you will find in the VM gallery by manually installing and configuring your own VM with the scripts found in this repo.
+
+### Set up an Enhanced Session Mode Linux VM
