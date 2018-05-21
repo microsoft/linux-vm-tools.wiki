@@ -14,5 +14,11 @@ After you’ve run your scripts, shut down your VM. On your host machine in a po
 `Set-VM -VMName <your_vm_name>  -EnhancedSessionTransportType HvSocket`
 
 Start your virtual machine and connect. You will be greeted with a connection prompt windows that asks for a screen resolution--this will indicate that everything is installed correctly.
+![connect window prompt](https://github.com/Microsoft/linux-vm-tools/blob/master/wiki/media/connectPrompt.PNG)
+
+
+This will take you to an xorg login. This indicates that you've successfully brokered a connection and that the xrdp service is running. Login to begin your session.
+
+![xorg login](https://github.com/Microsoft/linux-vm-tools/blob/master/wiki/media/xorglogin.PNG)
 
 
