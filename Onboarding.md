@@ -12,3 +12,7 @@ From a clean install of an Ubuntu 18.04 image, issue the following commands in a
 After you’ve run your scripts, shut down your VM. On your host machine in a powershell prompt, execute this command:
 
 `Set-VM -VMName <your_vm_name>  -EnhancedSessionTransportType HvSocket`
+
+Start your virtual machine and connect. You will be greeted with a connection prompt windows that asks for a screen resolution--this will indicate that everything is installed correctly.
+
+
