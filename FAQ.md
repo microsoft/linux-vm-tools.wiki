@@ -1,5 +1,15 @@
 Welcome to the FAQ! Find answers to a variety of Frequently Asked Questions below:
 
 
-## Q1. How do I...
-To-do: Add questions.
+## Q1. How do I share drives with my Linux VM?
+1. Connect to your running VM with the enhanced session dialog box. Click "show options"
+2. Click "Local Resources" tab
+3. Make sure printers is unchecked
+4. Click on "More" button
+5. Make sure "Drives" is checked.
+
+## Q2. Is sound supported?
+We do not support audio for enhanced mode today. 
+
+## Q3. Is RemoteFX supported?
+RemoteFX, a technology for supporting acceleration for certain graphics APIs (such as OpenGL), is not supported in Enhanced Session Mode Linux VMs.
