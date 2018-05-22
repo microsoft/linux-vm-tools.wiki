@@ -15,3 +15,6 @@ We do not support audio for enhanced mode today.
 
 ## Q3. Is RemoteFX supported?
 RemoteFX, a technology for supporting acceleration for certain graphics APIs (such as OpenGL), is not supported in Enhanced Session Mode Linux VMs.
+
+## Q4. I'm experiencing slow performance. How do I fix this?
+We are aware that enhanced session mode with high resolution / high DPI displays causes performance degradation. This issue is on our backlog. In the interim, running at a lower resolution and giving your VM more virtual processors will help to provide a smoother experience.
