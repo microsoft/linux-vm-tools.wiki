@@ -8,6 +8,8 @@ Welcome to the FAQ! Find answers to a variety of Frequently Asked Questions belo
 4. Click on "More" button
 5. Make sure "Drives" is checked.
 
+_Please note: Sharing printers will cause for shared drives to break. Always make sure this is unchecked_
+
 ## Q2. Is sound supported?
 We do not support audio for enhanced mode today. 
 
