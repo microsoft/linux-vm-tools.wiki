@@ -18,3 +18,6 @@ RemoteFX, a technology for supporting acceleration for certain graphics APIs (su
 
 ## Q4. I'm experiencing slow performance. How do I fix this?
 We are aware that enhanced session mode with high resolution / high DPI displays causes performance degradation. This issue is on our backlog. In the interim, running at a lower resolution and giving your VM more virtual processors will help to provide a smoother experience.
+
+## Q4. Do I need to be on a particular version of Windows?
+You need to be on Windows 10 April 2018 update (1803) and beyond OR participate in the Insider flighting program.
