@@ -23,6 +23,8 @@ Start your virtual machine and connect. You will be greeted with a connection pr
 
 This will take you to an xorg login. This indicates that you've successfully brokered a connection and that the xrdp service is running. Login to begin your session.
 
+_NOTE: Enabling auto-login for your Ubuntu user causes an issue that will block enhanced mode from successfully connecting. Please ensure auto-login is DISABLED._
+
 ![xorg login](https://github.com/Microsoft/linux-vm-tools/blob/master/wiki/media/xorglogin.PNG)
 
-_NOTE: Enabling auto-login for your Ubuntu user causes an issue that will block enhanced mode from successfully connecting. Please ensure auto-login is DISABLED._
+
