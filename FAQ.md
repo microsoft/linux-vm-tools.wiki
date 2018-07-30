@@ -21,3 +21,6 @@ We are aware that enhanced session mode with high resolution / high DPI displays
 
 ## Q4. Do I need to be on a particular version of Windows?
 You need to be on Windows 10 April 2018 update (1803) and beyond OR participate in the Insider flighting program.
+
+## Q5. I can't make it past the blue XRDP login screen. What is wrong?
+Please make sure the account you are logging into has "auto-login" set to **disabled**.
