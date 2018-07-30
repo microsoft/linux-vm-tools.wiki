@@ -25,4 +25,4 @@ This will take you to an xorg login. This indicates that you've successfully bro
 
 ![xorg login](https://github.com/Microsoft/linux-vm-tools/blob/master/wiki/media/xorglogin.PNG)
 
-
+_NOTE: Enabling auto-login for your Ubuntu user causes an issue that will block enhanced mode from successfully connecting. Please ensure auto-login is DISABLED._
