@@ -31,7 +31,7 @@ Please make sure you have an Ubuntu **Desktop** image. These steps will not work
 `wget https://raw.githubusercontent.com/Microsoft/linux-vm-tools/master/ubuntu/16.04/install.sh`  
 `wget https://raw.githubusercontent.com/Microsoft/linux-vm-tools/master/ubuntu/16.04/config-user.sh`  
 `sudo chmod +x *.sh`  
-`sudo ./install.sh
+`sudo ./install.sh`
 
 Install.sh will need to be run **twice** in order for the script to execute fully (it must perform a reboot mid-script). That is, once your VM reboots, you’ll need to change dir into the location of the script and run again. Once you’ve finished running the install.sh script, you’ll need to run config-user.sh
 
