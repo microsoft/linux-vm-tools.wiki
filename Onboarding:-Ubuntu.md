@@ -4,6 +4,9 @@ We will soon support enhanced Ubuntu VMs for Hyper-V through our [VM gallery](ht
 
 You need to be on Windows 10 April 2018 update (1803) or later.
 
+## Ubuntu 18.04
+Please make sure you have an Ubuntu **Desktop** image. These steps will not work for Server-based images.
+
 ### Set up an Enhanced Session Mode Linux VM
 
 From a clean install of an Ubuntu 18.04 image, issue the following commands in a terminal:
