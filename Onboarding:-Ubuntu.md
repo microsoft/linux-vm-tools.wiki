@@ -2,7 +2,8 @@ We will soon support enhanced Ubuntu VMs for Hyper-V through our [VM gallery](ht
 
 ### Prerequisites
 
-You need to be on Windows 10 April 2018 update (1803) or later. Virtualization must be enabled in the BIOS and you must have the Hyper-V feature turned on (Note: Windows 10 Home does not support Hyper-V).
+* You need to be on Windows 10 April 2018 update (1803) or later. 
+* Virtualization must be enabled in the BIOS and you must have the Hyper-V feature turned on (_Note: Windows 10 Home does not support Hyper-V_).
 
 ## Ubuntu 18.04
 Please make sure you have an Ubuntu **Desktop** image. These steps will not work for Server-based images. From a clean install of an Ubuntu 18.04 image, issue the following commands in a terminal:
