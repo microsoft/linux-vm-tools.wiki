@@ -28,7 +28,7 @@ _NOTE: Enabling auto-login for your Ubuntu user causes an issue that will block 
 ## Ubuntu 16.04
 Please make sure you have an Ubuntu **Desktop** image. These steps will not work for Server-based images. From a clean install of an Ubuntu 16.04 image, issue the following commands in a terminal:
 
-`wget https://raw.githubusercontent.com/Microsoft/linux-vm-tools/master/ubuntu/16.04/install.sh`
+`wget https://raw.githubusercontent.com/Microsoft/linux-vm-tools/master/ubuntu/16.04/install.sh`  
 `wget https://raw.githubusercontent.com/Microsoft/linux-vm-tools/master/ubuntu/16.04/config-user.sh`  
 `sudo chmod +x *.sh`  
 `sudo ./install.sh
