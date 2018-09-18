@@ -5,7 +5,7 @@ We support an enhanced Ubuntu VM for Hyper-V through our [VM gallery](https://bl
 * You need to be on Windows 10 April 2018 update (1803) or later. 
 * Virtualization must be enabled in the BIOS and you must have the Hyper-V feature turned on (_Note: Windows 10 Home does not support Hyper-V_).
 
-### Quick Create Gallery
+## Quick Create Gallery
 To use the VM gallery to create a VM with the latest Ubuntu version:
 
 1. Open the VM gallery by typing "Hyper-V Quick Create" in the Windows Search Bar and opening the app.
