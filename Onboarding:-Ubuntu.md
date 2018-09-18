@@ -10,9 +10,13 @@ To use the VM gallery to create a VM with the latest Ubuntu version:
 
 1. Open the VM gallery by typing "Hyper-V Quick Create" in the Windows Search Bar and opening the app.
 ![quick create app in menu](https://github.com/Microsoft/linux-vm-tools/blob/master/wiki/media/galleryinmenu.png)
+
 2. Select 'Ubuntu 18.04.1 LTS' From the menu and click Create Virtual Machine.
 ![quick create](https://github.com/Microsoft/linux-vm-tools/blob/master/wiki/media/quickcreate.PNG)
+
 3. The VM image will be downloaded and verified.
+![downloading image](https://github.com/Microsoft/linux-vm-tools/blob/master/wiki/media/downloadvm.PNG)
+
 4. Start your VM and you will be guided through setting up Ubuntu (adding user account, timezone, etc).
 5. Once setup is complete, you will automatically be prompted to select your display resolution.
 6. Once you connect, you'll be greeted by the XRDP prompt to login. Make sure "Xorg" is selected from the dropdown menu before logging in.
