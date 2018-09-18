@@ -21,7 +21,10 @@ To use the VM gallery to create a VM with the latest Ubuntu version:
 ![start vm](https://github.com/Microsoft/linux-vm-tools/blob/master/wiki/media/vmstart.PNG)
 
 5. Once setup is complete, you will automatically be prompted to select your display resolution.
+![connect to vm](https://github.com/Microsoft/linux-vm-tools/blob/master/wiki/media/vmconnect.PNG)
+
 6. Once you connect, you'll be greeted by the XRDP prompt to login. Make sure "Xorg" is selected from the dropdown menu before logging in.
+![xrdp login](https://github.com/Microsoft/linux-vm-tools/blob/master/wiki/media/xrdplogin.PNG)
 
 Alternatively, you can achieve a similar experience to what you will find in the VM gallery by manually installing and configuring your own VM with the scripts found in this repo. The instructions for this are below.
 
