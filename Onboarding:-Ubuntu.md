@@ -1,4 +1,13 @@
-We support an enhanced Ubuntu VM for Hyper-V through our [VM gallery](https://blogs.windows.com/buildingapps/2018/09/17/run-ubuntu-virtual-machines-made-even-easier-with-hyper-v-quick-create/#zihHwZQT5iIamMEI.97). To use the VM gallery:
+We support an enhanced Ubuntu VM for Hyper-V through our [VM gallery](https://blogs.windows.com/buildingapps/2018/09/17/run-ubuntu-virtual-machines-made-even-easier-with-hyper-v-quick-create/#zihHwZQT5iIamMEI.97). Using the VM Gallery is the preferred method for setting up an enhanced Ubuntu VM in Hyper-V.
+
+### Prerequisites
+
+* You need to be on Windows 10 April 2018 update (1803) or later. 
+* Virtualization must be enabled in the BIOS and you must have the Hyper-V feature turned on (_Note: Windows 10 Home does not support Hyper-V_).
+
+### Quick Create Gallery
+
+To use the VM gallery:
 
 1. Open the VM gallery by typing "Hyper-V Quick Create" in the Windows Search Bar and opening the app.
 2. Select 'Ubuntu 18.04.1 LTS' From the menu and click Create Virtual Machine.
@@ -9,12 +18,7 @@ We support an enhanced Ubuntu VM for Hyper-V through our [VM gallery](https://bl
 
 Alternatively, you can achieve a similar experience to what you will find in the VM gallery by manually installing and configuring your own VM with the scripts found in this repo. The instructions for this are below.
 
-### Prerequisites
-
-* You need to be on Windows 10 April 2018 update (1803) or later. 
-* Virtualization must be enabled in the BIOS and you must have the Hyper-V feature turned on (_Note: Windows 10 Home does not support Hyper-V_).
-
-## Ubuntu 18.04
+## Manual Config - Ubuntu 18.04
 Please make sure you have an Ubuntu **Desktop** image. These steps will not work for Server-based images. From a clean install of an Ubuntu 18.04 image, issue the following commands in a terminal:
 
 `wget https://raw.githubusercontent.com/Microsoft/linux-vm-tools/master/ubuntu/18.04/install.sh`  
@@ -35,7 +39,7 @@ _NOTE: Enabling auto-login for your Ubuntu user causes an issue that will block 
 
 ![xorg login](https://github.com/Microsoft/linux-vm-tools/blob/master/wiki/media/xorglogin.PNG)
 
-## Ubuntu 16.04
+## Manual Config - Ubuntu 16.04
 Please make sure you have an Ubuntu **Desktop** image. These steps will not work for Server-based images. From a clean install of an Ubuntu 16.04 image, issue the following commands in a terminal:
 
 `wget https://raw.githubusercontent.com/Microsoft/linux-vm-tools/master/ubuntu/16.04/install.sh`  
