@@ -1,4 +1,13 @@
-We will soon support enhanced Ubuntu VMs for Hyper-V through our [VM gallery](https://docs.microsoft.com/en-us/virtualization/hyper-v-on-windows/quick-start/quick-create-virtual-machine). Alternatively, you can achieve a similar experience to what you will find in the VM gallery by manually installing and configuring your own VM with the scripts found in this repo.
+We support an enhanced Ubuntu VM for Hyper-V through our [VM gallery](https://blogs.windows.com/buildingapps/2018/09/17/run-ubuntu-virtual-machines-made-even-easier-with-hyper-v-quick-create/#zihHwZQT5iIamMEI.97). To use the VM gallery:
+
+1. Open the VM gallery by typing "Hyper-V Quick Create" in the Windows Search Bar and opening the app.
+2. Select 'Ubuntu 18.04.1 LTS' From the menu and click Create Virtual Machine.
+3. The VM image will be downloaded and verified.
+4. Start your VM and you will be guided through setting up Ubuntu (adding user account, timezone, etc).
+5. Once setup is complete, you will automatically be prompted to select your display resolution.
+6. Once you connect, you'll be greeted by the XRDP prompt to login. Make sure "Xorg" is selected from the dropdown menu before logging in.
+
+Alternatively, you can achieve a similar experience to what you will find in the VM gallery by manually installing and configuring your own VM with the scripts found in this repo. The instructions for this are below.
 
 ### Prerequisites
 
