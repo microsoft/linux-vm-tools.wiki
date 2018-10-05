@@ -1,12 +1,15 @@
 We support an enhanced Ubuntu VM for Hyper-V through our [VM gallery](https://blogs.windows.com/buildingapps/2018/09/17/run-ubuntu-virtual-machines-made-even-easier-with-hyper-v-quick-create/#zihHwZQT5iIamMEI.97). Using the VM Gallery is the preferred method for setting up an enhanced Ubuntu VM in Hyper-V.
 
+> [!Warning]  
+> <span id="warn-1">When completing the installation of your Ubuntu guest OS, DO NOT enable auto-login for your account. Enabling auto-login will prevent successful enhanced mode connections via xrdp</span>
+
 ### Prerequisites
 
 * You need to be on Windows 10 April 2018 update (1803) or later. 
 * Virtualization must be enabled in the BIOS and you must have the Hyper-V feature turned on (_Note: Windows 10 Home does not support Hyper-V_).
 
 ## Quick Create Gallery
-To use the VM gallery to create a VM with the latest Ubuntu version:
+We recommend relying on the Quick Create Gallery to give you an enhanced Ubuntu VM. To use the VM gallery to create a VM with the latest Ubuntu version:
 
 1. Open the VM gallery by typing "Hyper-V Quick Create" in the Windows Search Bar and opening the app.
 ![quick create app in menu](https://github.com/Microsoft/linux-vm-tools/blob/master/wiki/media/galleryinmenu.png)
