@@ -1,7 +1,8 @@
 We support an enhanced Ubuntu VM for Hyper-V through our [VM gallery](https://blogs.windows.com/buildingapps/2018/09/17/run-ubuntu-virtual-machines-made-even-easier-with-hyper-v-quick-create/#zihHwZQT5iIamMEI.97). Using the VM Gallery is the preferred method for setting up an enhanced Ubuntu VM in Hyper-V.
 
-> [!Warning]  
-> <span id="warn-1">When completing the installation of your Ubuntu guest OS, DO NOT enable auto-login for your account. Enabling auto-login will prevent successful enhanced mode connections via xrdp</span>
+**Please be advised:**
+> When completing the installation of your Ubuntu guest OS, DO NOT enable auto-login for your account. There is a bug where auto-login will prevent successful enhanced mode connections via xrdp
+
 
 ### Prerequisites
 
