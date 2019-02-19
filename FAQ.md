@@ -26,6 +26,6 @@ You need to be on Windows 10 April 2018 update (1803) and beyond OR participate 
 Please make sure the account you are logging into has "auto-login" set to **disabled**.
 
 ## Q6. Can I connect to the VM over tcp instead of through Hyper-V Manager
-Yes, you can re-configure xrdp.ini to instead connect over tcp. You _cannot_ configure xrdp to connect over both (see [issue #31](https://github.com/Microsoft/linux-vm-tools/issues/31)). **If you choose to configure xrdo to connect over tcp instead, you will break the Enhanced Session Mode functionality for your VM.**
+Yes, you can re-configure xrdp.ini to instead connect over tcp. You _cannot_ configure xrdp to connect over both (see [issue #31](https://github.com/Microsoft/linux-vm-tools/issues/31)). **If you choose to configure xrdp to connect over tcp instead, you will break the Enhanced Session Mode functionality for your VM.**
 
-To configure xrdp to accept connections via tcp instead, edit `xrdp.ini` to set `use_vsock=false` and `security_layer=negotiate`. Save the file changes. Restart the VM and connect over a tcp client (Enhanced Mode will from Hyper-V Manager will no longer work).
+To configure xrdp to accept connections via tcp instead, edit `xrdp.ini` to set `use_vsock=false` and `security_layer=negotiate`. Save the file changes. Restart the VM for the changes to take effect.
